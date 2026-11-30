@@ -1,6 +1,58 @@
 {
  "jobs": [
   {
+   "id": "4444006514",
+   "title": "Data Scientist",
+   "company": "Aircall",
+   "location": "New York, NY",
+   "posted": "2026-11-30",
+   "posted_label": "16 minutes ago",
+   "url": "https://www.linkedin.com/jobs/view/data-scientist-at-aircall-4444006514",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQELdXZIqmS2Bw/company-logo_100_100/company-logo_100_100/0/1731685847737/aircall_logo?e=2147483647&v=beta&t=GR9pKUZcasvnDshXhcl83dqWfX3Sl1Y4B9ZYNzUP08Q",
+   "category": "data-scientist",
+   "metro": "nyc",
+   "first_seen": "2026-11-30T12:22:53+00:00"
+  },
+  {
+   "id": "4453794269",
+   "title": "Data Scientist",
+   "company": "Clay",
+   "location": "San Francisco, CA",
+   "posted": "2026-11-30",
+   "posted_label": "1 hour ago",
+   "url": "https://www.linkedin.com/jobs/view/data-scientist-at-clay-4453794269",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQHukwQ63Pmbug/company-logo_100_100/B4EZ.GwoYBHkAI-/0/1784672323299/grow_with_clay_logo?e=2147483647&v=beta&t=JdUSUVCsqwbsKj5Z4awghTfb6RNZUUQYDRjIGvultFg",
+   "category": "data-scientist",
+   "metro": "sf",
+   "first_seen": "2026-11-30T12:20:44+00:00"
+  },
+  {
+   "id": "4387480569",
+   "title": "Data Scientist - Behavior Evaluation",
+   "company": "Zoox",
+   "location": "Foster City, CA",
+   "posted": "2026-11-30",
+   "posted_label": "1 hour ago",
+   "url": "https://www.linkedin.com/jobs/view/data-scientist-behavior-evaluation-at-zoox-4387480569",
+   "logo": "https://media.licdn.com/dms/image/v2/C560BAQF2yqp_9BrVew/company-logo_100_100/company-logo_100_100/0/1654722579134/zoox_inc_logo?e=2147483647&v=beta&t=FPOUudBcBpcmNhUMYHw7uRlMo-NKIB7qyShJckxj1LA",
+   "category": "data-scientist",
+   "metro": "sf",
+   "first_seen": "2026-11-30T12:20:44+00:00"
+  },
+  {
+   "id": "4453645190",
+   "title": "Senior Data Scientist, Ads",
+   "company": "Reddit, Inc.",
+   "location": "San Francisco, CA",
+   "posted": "2026-11-30",
+   "posted_label": "2 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/senior-data-scientist-ads-at-reddit-inc-4453645190",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQFQPgrgVb19Kw/company-logo_100_100/company-logo_100_100/0/1701361977075/reddit_com_logo?e=2147483647&v=beta&t=S_j2qaXgVGuvPyRowFA_Agumnsk-RdYOw3ZZP6Gxoew",
+   "category": "data-scientist",
+   "metro": "sf",
+   "first_seen": "2026-11-30T12:20:44+00:00"
+  },
+  {
    "id": "4453644934",
    "title": "AIT - AI Data Scientist Manager",
    "company": "PwC",
@@ -10802,9 +10854,9 @@
   "chi": "Chicago",
   "nyc": "New York"
  },
- "last_run": "2026-11-30T02:15:41+00:00",
- "next_run": "2026-11-30T02:40:08+00:00",
+ "last_run": "2026-11-30T12:24:27+00:00",
+ "next_run": "2026-11-30T12:42:03+00:00",
  "status": "live",
- "error": "Corporate Development / New York: HTTP Error 429: Too Many Requests",
+ "error": "Corporate Development / San Francisco: HTTP Error 429: Too Many Requests; Strategic Finance / San Francisco: HTTP Error 429: Too Many Requests; Data Scientist / San Francisco: HTTP Error 429: Too Many Requests",
  "poll_minutes": 30
 }
