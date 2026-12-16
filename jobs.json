@@ -1,6 +1,136 @@
 {
  "jobs": [
   {
+   "id": "4502776980",
+   "title": "Sr Data Scientist",
+   "company": "PayPal",
+   "location": "Chicago, IL",
+   "posted": "2026-12-15",
+   "posted_label": "19 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/sr-data-scientist-at-paypal-4502776980",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQGlX0cKdGRk-w/company-logo_100_100/company-logo_100_100/0/1725506319701?e=2147483647&v=beta&t=EfHoqyaVYveWMzdT_6PpJbGNGS1P4dUk3ZryqIQRhjc",
+   "category": "data-scientist",
+   "metro": "chi",
+   "first_seen": "2026-12-16T19:05:21+00:00"
+  },
+  {
+   "id": "4503214212",
+   "title": "Data Scientist/Machine Learning (Payments, Fraud & Risk)",
+   "company": "Access Search, Inc.",
+   "location": "Chicago, IL",
+   "posted": "2026-12-16",
+   "posted_label": "4 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/data-scientist-machine-learning-payments-fraud-risk-at-access-search-inc-4503214212",
+   "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQF0VFrx7p-pTg/company-logo_100_100/company-logo_100_100/0/1630498684859/access_search_inc_logo?e=2147483647&v=beta&t=IXD0BRTHyo1fW72cJCQBvRxPcTB0XIkHUjAQzt6JVJ0",
+   "category": "data-scientist",
+   "metro": "chi",
+   "first_seen": "2026-12-16T19:05:21+00:00"
+  },
+  {
+   "id": "4500780479",
+   "title": "Director of Strategic Finance",
+   "company": "Atlas Search",
+   "location": "New York, NY",
+   "posted": "2026-12-15",
+   "posted_label": "22 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/director-of-strategic-finance-at-atlas-search-4500780479",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQE-cy3kl_Oa-g/company-logo_100_100/B4EZ.UCESDJ0AM-/0/1784894997906/atlas_search_logo?e=2147483647&v=beta&t=D5GZL4fz95Cn0mbUmjxO-gukHew2vjn_jt1F2vNWm8M",
+   "category": "stratfin",
+   "metro": "nyc",
+   "first_seen": "2026-12-16T18:58:33+00:00"
+  },
+  {
+   "id": "4501840342",
+   "title": "Strategic Finance Manager",
+   "company": "F. Schumacher & Co.",
+   "location": "New York, NY",
+   "posted": "2026-12-15",
+   "posted_label": "20 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/strategic-finance-manager-at-f-schumacher-co-4501840342",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQEM2VV7Ol8YPw/company-logo_100_100/company-logo_100_100/0/1738177856202/f_schumacher__co_logo?e=2147483647&v=beta&t=HMymr-P1M1_WoVUTijmFem26AJnuY_AKmmH_Z474HFc",
+   "category": "stratfin",
+   "metro": "nyc",
+   "first_seen": "2026-12-16T18:58:33+00:00"
+  },
+  {
+   "id": "4503243554",
+   "title": "Senior Associate, Strategic Finance - Retail",
+   "company": "Toast",
+   "location": "New York, NY",
+   "posted": "2026-12-16",
+   "posted_label": "24 minutes ago",
+   "url": "https://www.linkedin.com/jobs/view/senior-associate-strategic-finance-retail-at-toast-4503243554",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQEQ4d9ZKcaqEQ/company-logo_100_100/B4EZ2SM6i.HsAQ-/0/1776274352584/toast_inc_logo?e=2147483647&v=beta&t=1JD2D8HeBMWgcMkB0lITFT4ZjCtO4bL6gYQSL5tNlyk",
+   "category": "stratfin",
+   "metro": "nyc",
+   "first_seen": "2026-12-16T18:58:33+00:00"
+  },
+  {
+   "id": "4502107280",
+   "title": "Senior Associate, Strategic Finance (Corporate)",
+   "company": "Teli Labs",
+   "location": "New York, NY",
+   "posted": "2026-12-16",
+   "posted_label": "10 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/senior-associate-strategic-finance-corporate-at-teli-labs-4502107280",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG5EhqMP4g__Q/company-logo_100_100/B4EZpprrWmHcAQ-/0/1762709649194/teli_labs_logo?e=2147483647&v=beta&t=SV_Ot_WlafpaPmVau5Oul1dXgGQUwudwFfi3C19nmPE",
+   "category": "stratfin",
+   "metro": "nyc",
+   "first_seen": "2026-12-16T18:58:33+00:00"
+  },
+  {
+   "id": "4478174457",
+   "title": "VP of Strategic Finance",
+   "company": "Lightning AI",
+   "location": "San Francisco, CA",
+   "posted": "2026-12-16",
+   "posted_label": "7 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/vp-of-strategic-finance-at-lightning-ai-4478174457",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQGYaON2xQl3JA/company-logo_100_100/B56Z_YIuVcG4AI-/0/1786037593651/pytorch_lightning_logo?e=2147483647&v=beta&t=f-qM3vvic33Mraz79ms33iIFUj5eziBxwoCqvv7LtU8",
+   "category": "stratfin",
+   "metro": "sf",
+   "first_seen": "2026-12-16T18:54:56+00:00"
+  },
+  {
+   "id": "4503253103",
+   "title": "Senior Associate, Strategic Finance - Retail",
+   "company": "Toast",
+   "location": "San Francisco, CA",
+   "posted": "2026-12-16",
+   "posted_label": "20 minutes ago",
+   "url": "https://www.linkedin.com/jobs/view/senior-associate-strategic-finance-retail-at-toast-4503253103",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQEQ4d9ZKcaqEQ/company-logo_100_100/B4EZ2SM6i.HsAQ-/0/1776274352584/toast_inc_logo?e=2147483647&v=beta&t=1JD2D8HeBMWgcMkB0lITFT4ZjCtO4bL6gYQSL5tNlyk",
+   "category": "stratfin",
+   "metro": "sf",
+   "first_seen": "2026-12-16T18:54:56+00:00"
+  },
+  {
+   "id": "4503230851",
+   "title": "Corporate Development Associate",
+   "company": "Atrium",
+   "location": "New York, NY",
+   "posted": "2026-12-16",
+   "posted_label": "42 minutes ago",
+   "url": "https://www.linkedin.com/jobs/view/corporate-development-associate-at-atrium-4503230851",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG2dq9_gynCDQ/company-logo_100_100/B4EZuOihe9KkAc-/0/1767622973726/atrium_logo?e=2147483647&v=beta&t=iCNRZ-jaAbRbMrwpjDr9epP8jBaIi7fwjUAfYnj4qeY",
+   "category": "corpdev",
+   "metro": "nyc",
+   "first_seen": "2026-12-16T18:53:21+00:00"
+  },
+  {
+   "id": "4501836934",
+   "title": "Senior Associate, Corporate Development & Strategy",
+   "company": "Cantina Labs",
+   "location": "San Francisco, CA",
+   "posted": "2026-12-15",
+   "posted_label": "19 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/senior-associate-corporate-development-strategy-at-cantina-labs-4501836934",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQHUY2Dbzc6odQ/company-logo_100_100/company-logo_100_100/0/1687804095449/cantinaai_logo?e=2147483647&v=beta&t=NsAhhoCA1Nyk5Lhnp_VzFiSV-W6zOSA2mcRg6b5LoQY",
+   "category": "corpdev",
+   "metro": "sf",
+   "first_seen": "2026-12-16T18:51:14+00:00"
+  },
+  {
    "id": "4502671899",
    "title": "Data Scientist",
    "company": "Hays",
@@ -14013,32 +14143,6 @@
    "category": "corpdev",
    "metro": "sf",
    "first_seen": "2026-11-16T19:48:05+00:00"
-  },
-  {
-   "id": "4466048755",
-   "title": "J.P. Morgan Wealth Management - Private Client Investment Associate - Oak Park, IL",
-   "company": "JPMorganChase",
-   "location": "Oak Park, IL",
-   "posted": "2026-11-16",
-   "posted_label": "Just now",
-   "url": "https://www.linkedin.com/jobs/view/j-p-morgan-wealth-management-private-client-investment-associate-oak-park-il-at-jpmorganchase-4466048755",
-   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQGxpntCyRgsuA/company-logo_100_100/company-logo_100_100/0/1718711710850/jpmorganchase_logo?e=2147483647&v=beta&t=kP6Xf9uye25nDGkk4RmP87zYyfNqaQWny7e5o3WyKhI",
-   "category": "invassoc",
-   "metro": "chi",
-   "first_seen": "2026-11-16T09:27:46+00:00"
-  },
-  {
-   "id": "4489853439",
-   "title": "Strategic Finance & Business Development Associate",
-   "company": "Allied Aero Aviation LLC",
-   "location": "Bridgewater, NJ",
-   "posted": "2026-11-16",
-   "posted_label": "8 hours ago",
-   "url": "https://www.linkedin.com/jobs/view/strategic-finance-business-development-associate-at-allied-aero-aviation-llc-4489853439",
-   "logo": "https://media.licdn.com/dms/image/v2/D560BAQGCHbZhfAf9zw/company-logo_100_100/B56aHX5t2mKMAI-/0/1794623594173?e=2147483647&v=beta&t=f9Xz4k581MMY8FN2i1nIn9s9BMjD25HF3pP_XACdBBs",
-   "category": "stratfin",
-   "metro": "nyc",
-   "first_seen": "2026-11-16T09:27:38+00:00"
   }
  ],
  "categories": {
@@ -14052,9 +14156,9 @@
   "chi": "Chicago",
   "nyc": "New York"
  },
- "last_run": "2026-12-16T08:12:47+00:00",
- "next_run": "2026-12-16T08:28:30+00:00",
+ "last_run": "2026-12-16T19:06:58+00:00",
+ "next_run": "2026-12-16T19:21:14+00:00",
  "status": "live",
- "error": "Corporate Development / San Francisco: HTTP Error 429: Too Many Requests; Corporate Development / New York: HTTP Error 429: Too Many Requests; Strategic Finance / Chicago: HTTP Error 429: Too Many Requests",
+ "error": "Corporate Development / Chicago: HTTP Error 429: Too Many Requests; Strategic Finance / Chicago: HTTP Error 429: Too Many Requests; Investment Associate / Chicago: HTTP Error 429: Too Many Requests",
  "poll_minutes": 30
 }
