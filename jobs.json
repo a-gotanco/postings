@@ -1,6 +1,71 @@
 {
  "jobs": [
   {
+   "id": "4503336356",
+   "title": "Senior Data Scientist (growth-stage startup)",
+   "company": "Jerry",
+   "location": "New York, NY",
+   "posted": "2026-12-19",
+   "posted_label": "4 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/senior-data-scientist-growth-stage-startup-at-jerry-4503336356",
+   "logo": "https://media.licdn.com/dms/image/v2/C560BAQFn2QCrOCDMwg/company-logo_100_100/company-logo_100_100/0/1630648185818/jerryinc_logo?e=2147483647&v=beta&t=av36t83Kd04m6aR-OU4KCi1lrpySrASAdTcDVKhzXsY",
+   "category": "data-scientist",
+   "metro": "nyc",
+   "first_seen": "2026-12-19T08:31:50+00:00"
+  },
+  {
+   "id": "4503340190",
+   "title": "Staff Data Scientist (growth-stage startup)",
+   "company": "Jerry",
+   "location": "New York, NY",
+   "posted": "2026-12-19",
+   "posted_label": "4 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/staff-data-scientist-growth-stage-startup-at-jerry-4503340190",
+   "logo": "https://media.licdn.com/dms/image/v2/C560BAQFn2QCrOCDMwg/company-logo_100_100/company-logo_100_100/0/1630648185818/jerryinc_logo?e=2147483647&v=beta&t=av36t83Kd04m6aR-OU4KCi1lrpySrASAdTcDVKhzXsY",
+   "category": "data-scientist",
+   "metro": "nyc",
+   "first_seen": "2026-12-19T08:31:50+00:00"
+  },
+  {
+   "id": "4503337365",
+   "title": "Senior Data Scientist (growth-stage startup)",
+   "company": "Jerry",
+   "location": "San Francisco Bay Area",
+   "posted": "2026-12-19",
+   "posted_label": "4 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/senior-data-scientist-growth-stage-startup-at-jerry-4503337365",
+   "logo": "https://media.licdn.com/dms/image/v2/C560BAQFn2QCrOCDMwg/company-logo_100_100/company-logo_100_100/0/1630648185818/jerryinc_logo?e=2147483647&v=beta&t=av36t83Kd04m6aR-OU4KCi1lrpySrASAdTcDVKhzXsY",
+   "category": "data-scientist",
+   "metro": "sf",
+   "first_seen": "2026-12-19T08:31:39+00:00"
+  },
+  {
+   "id": "4503330558",
+   "title": "Staff Data Scientist (growth-stage startup)",
+   "company": "Jerry",
+   "location": "San Francisco Bay Area",
+   "posted": "2026-12-19",
+   "posted_label": "4 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/staff-data-scientist-growth-stage-startup-at-jerry-4503330558",
+   "logo": "https://media.licdn.com/dms/image/v2/C560BAQFn2QCrOCDMwg/company-logo_100_100/company-logo_100_100/0/1630648185818/jerryinc_logo?e=2147483647&v=beta&t=av36t83Kd04m6aR-OU4KCi1lrpySrASAdTcDVKhzXsY",
+   "category": "data-scientist",
+   "metro": "sf",
+   "first_seen": "2026-12-19T08:31:39+00:00"
+  },
+  {
+   "id": "4504190351",
+   "title": "Founding Strategic Finance Lead",
+   "company": "Blossom",
+   "location": "New York, NY",
+   "posted": "2026-12-18",
+   "posted_label": "8 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/founding-strategic-finance-lead-at-blossom-4504190351",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQHmZIXWaQE7vA/company-logo_100_100/company-logo_100_100/0/1723745745089/join_blossom_health_logo?e=2147483647&v=beta&t=CGMkWi8ftwyCO7ZQqte-awlWjmWAGU-TF6cM0XPWTxA",
+   "category": "stratfin",
+   "metro": "nyc",
+   "first_seen": "2026-12-19T08:31:18+00:00"
+  },
+  {
    "id": "4384382908",
    "title": "Senior Data Scientist, Research Engineer",
    "company": "Crusoe",
@@ -13220,9 +13285,9 @@
   "chi": "Chicago",
   "nyc": "New York"
  },
- "last_run": "2026-12-19T02:43:45+00:00",
- "next_run": "2026-12-19T03:04:53+00:00",
+ "last_run": "2026-12-19T08:31:54+00:00",
+ "next_run": "2026-12-19T09:00:20+00:00",
  "status": "live",
- "error": "Corporate Development / New York: HTTP Error 429: Too Many Requests; Strategic Finance / New York: HTTP Error 429: Too Many Requests; Investment Associate / San Francisco: HTTP Error 429: Too Many Requests",
+ "error": null,
  "poll_minutes": 30
 }
