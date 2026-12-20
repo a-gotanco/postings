@@ -1,6 +1,32 @@
 {
  "jobs": [
   {
+   "id": "4504325548",
+   "title": "Product Data Scientist - London",
+   "company": "Archer",
+   "location": "New York, NY",
+   "posted": "2026-12-19",
+   "posted_label": "18 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/product-data-scientist-london-at-archer-4504325548",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF-GCMi0fraoQ/company-logo_100_100/B4EaGbJDjgIYAI-/0/1793604205004/meet_archer_logo?e=2147483647&v=beta&t=Bacif0ksIUGES5R-WLoh0GBh7ad1NGirjFgA3yEnCIM",
+   "category": "data-scientist",
+   "metro": "nyc",
+   "first_seen": "2026-12-20T00:54:02+00:00"
+  },
+  {
+   "id": "4462811434",
+   "title": "Principal Data Scientist",
+   "company": "Microsoft",
+   "location": "Mountain View, CA",
+   "posted": "2026-12-19",
+   "posted_label": "8 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/principal-data-scientist-at-microsoft-4462811434",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQH32RJQCl3dDQ/company-logo_100_100/B56ZYQ0mrGGoAU-/0/1744038948046/microsoft_logo?e=2147483647&v=beta&t=rr_7_bFRKp6umQxIHErPOZHtR8dMPIYeTjlKFdotJBY",
+   "category": "data-scientist",
+   "metro": "sf",
+   "first_seen": "2026-12-20T00:52:50+00:00"
+  },
+  {
    "id": "4504359532",
    "title": "Principal Data Scientist - AI for Data and Assessment",
    "company": "Capital One",
@@ -13038,9 +13064,9 @@
   "chi": "Chicago",
   "nyc": "New York"
  },
- "last_run": "2026-12-19T22:07:13+00:00",
- "next_run": "2026-12-19T22:29:44+00:00",
+ "last_run": "2026-12-20T00:54:06+00:00",
+ "next_run": "2026-12-20T01:16:07+00:00",
  "status": "live",
- "error": "Strategic Finance / San Francisco: HTTP Error 429: Too Many Requests",
+ "error": "Investment Associate / Chicago: HTTP Error 429: Too Many Requests",
  "poll_minutes": 30
 }
