@@ -1,6 +1,19 @@
 {
  "jobs": [
   {
+   "id": "4505495925",
+   "title": "VP Strategic Finance & Corporate Development",
+   "company": "Marwood Group",
+   "location": "New York City Metropolitan Area",
+   "posted": "2026-12-23",
+   "posted_label": "2 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/vp-strategic-finance-corporate-development-at-marwood-group-4505495925",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG6o803_1_P1Q/company-logo_100_100/company-logo_100_100/0/1720034605001/marwood_group_logo?e=2147483647&v=beta&t=3UH-ukaXZxpWUyEwAyyTbl2Oj9UhY-ZwR1Fu_6_dmdw",
+   "category": "corpdev",
+   "metro": "nyc",
+   "first_seen": "2026-12-23T03:35:35+00:00"
+  },
+  {
    "id": "4505435971",
    "title": "Data Scientist - HEDIS Member Engagement",
    "company": "CVS Health",
@@ -11829,8 +11842,8 @@
   "chi": "Chicago",
   "nyc": "New York"
  },
- "last_run": "2026-12-22T23:31:04+00:00",
- "next_run": "2026-12-22T23:59:29+00:00",
+ "last_run": "2026-12-23T03:38:29+00:00",
+ "next_run": "2026-12-23T04:05:24+00:00",
  "status": "live",
  "error": null,
  "poll_minutes": 30
