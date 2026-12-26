@@ -11465,9 +11465,9 @@
   "chi": "Chicago",
   "nyc": "New York"
  },
- "last_run": "2026-12-25T22:13:44+00:00",
- "next_run": "2026-12-25T22:38:46+00:00",
+ "last_run": "2026-12-26T02:38:00+00:00",
+ "next_run": "2026-12-26T03:05:30+00:00",
  "status": "live",
- "error": "Strategic Finance / Chicago: HTTP Error 429: Too Many Requests",
+ "error": null,
  "poll_minutes": 30
 }
