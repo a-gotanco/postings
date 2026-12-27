@@ -10932,8 +10932,8 @@
   "chi": "Chicago",
   "nyc": "New York"
  },
- "last_run": "2026-12-26T23:37:49+00:00",
- "next_run": "2026-12-27T00:04:20+00:00",
+ "last_run": "2026-12-27T02:52:35+00:00",
+ "next_run": "2026-12-27T03:18:37+00:00",
  "status": "live",
  "error": null,
  "poll_minutes": 30
