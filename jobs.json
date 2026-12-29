@@ -1,6 +1,84 @@
 {
  "jobs": [
   {
+   "id": "4505851383",
+   "title": "Data Scientist Lead - Vice President - Payments Data and Analytic",
+   "company": "Archer",
+   "location": "Jersey City, NJ",
+   "posted": "2026-12-29",
+   "posted_label": "4 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/data-scientist-lead-vice-president-payments-data-and-analytic-at-archer-4505851383",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF-GCMi0fraoQ/company-logo_100_100/B4EaGbJDjgIYAI-/0/1793604205004/meet_archer_logo?e=2147483647&v=beta&t=Bacif0ksIUGES5R-WLoh0GBh7ad1NGirjFgA3yEnCIM",
+   "category": "data-scientist",
+   "metro": "nyc",
+   "first_seen": "2026-12-29T10:46:51+00:00"
+  },
+  {
+   "id": "4505847482",
+   "title": "Data Scientist (Small Business Product) - Senior Associate",
+   "company": "Archer",
+   "location": "New York, NY",
+   "posted": "2026-12-29",
+   "posted_label": "4 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/data-scientist-small-business-product-senior-associate-at-archer-4505847482",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF-GCMi0fraoQ/company-logo_100_100/B4EaGbJDjgIYAI-/0/1793604205004/meet_archer_logo?e=2147483647&v=beta&t=Bacif0ksIUGES5R-WLoh0GBh7ad1NGirjFgA3yEnCIM",
+   "category": "data-scientist",
+   "metro": "nyc",
+   "first_seen": "2026-12-29T10:46:51+00:00"
+  },
+  {
+   "id": "4505827928",
+   "title": "Data Scientist, Marketing",
+   "company": "Wealthfront",
+   "location": "New York, NY",
+   "posted": "2026-12-29",
+   "posted_label": "6 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/data-scientist-marketing-at-wealthfront-4505827928",
+   "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQG6M7DOW16NgQ/company-logo_100_100/company-logo_100_100/0/1630561780052/wealthfront_logo?e=2147483647&v=beta&t=R23Nw1MprSWivoHyvHYXAzX-sQG8-GzLkulesezfsus",
+   "category": "data-scientist",
+   "metro": "nyc",
+   "first_seen": "2026-12-29T10:46:51+00:00"
+  },
+  {
+   "id": "4506899830",
+   "title": "Associate Data Scientist II \u2013 Early Discovery Science",
+   "company": "BioSpace",
+   "location": "North Chicago, IL",
+   "posted": "2026-12-29",
+   "posted_label": "5 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/associate-data-scientist-ii-%E2%80%93-early-discovery-science-at-biospace-4506899830",
+   "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQGZiHXPauZl9A/company-logo_100_100/company-logo_100_100/0/1630473326310/biospaceinc_logo?e=2147483647&v=beta&t=goRNJphB-EQIv750NZtHPhKuGAWBlfqsScGl9DIPVr0",
+   "category": "data-scientist",
+   "metro": "chi",
+   "first_seen": "2026-12-29T10:46:47+00:00"
+  },
+  {
+   "id": "4505844053",
+   "title": "Data Scientist, Marketing",
+   "company": "Wealthfront",
+   "location": "Palo Alto, CA",
+   "posted": "2026-12-29",
+   "posted_label": "6 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/data-scientist-marketing-at-wealthfront-4505844053",
+   "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQG6M7DOW16NgQ/company-logo_100_100/company-logo_100_100/0/1630561780052/wealthfront_logo?e=2147483647&v=beta&t=R23Nw1MprSWivoHyvHYXAzX-sQG8-GzLkulesezfsus",
+   "category": "data-scientist",
+   "metro": "sf",
+   "first_seen": "2026-12-29T10:46:42+00:00"
+  },
+  {
+   "id": "4489675894",
+   "title": "Strategic Finance Analyst",
+   "company": "Discord",
+   "location": "San Francisco, CA",
+   "posted": "2026-12-29",
+   "posted_label": "22 minutes ago",
+   "url": "https://www.linkedin.com/jobs/view/strategic-finance-analyst-at-discord-4489675894",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQEGavKonGPGcw/company-logo_100_100/company-logo_100_100/0/1719257940480/discord_logo?e=2147483647&v=beta&t=QqNnNuiOygDtzBPDZ_Pk9F9WOTPBb4aExfKHM412qaU",
+   "category": "stratfin",
+   "metro": "sf",
+   "first_seen": "2026-12-29T10:45:43+00:00"
+  },
+  {
    "id": "4505827382",
    "title": "Senior Research Data Scientist",
    "company": "Tatari",
@@ -10698,19 +10776,6 @@
    "category": "corpdev",
    "metro": "nyc",
    "first_seen": "2026-11-29T11:47:50+00:00"
-  },
-  {
-   "id": "4486588175",
-   "title": "Assistant Director - Data Scientist",
-   "company": "Archer",
-   "location": "New York, NY",
-   "posted": "2026-11-28",
-   "posted_label": "15 hours ago",
-   "url": "https://www.linkedin.com/jobs/view/assistant-director-data-scientist-at-archer-4486588175",
-   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF-GCMi0fraoQ/company-logo_100_100/B4EaGbJDjgIYAI-/0/1793604205004/meet_archer_logo?e=2147483647&v=beta&t=Bacif0ksIUGES5R-WLoh0GBh7ad1NGirjFgA3yEnCIM",
-   "category": "data-scientist",
-   "metro": "nyc",
-   "first_seen": "2026-11-29T03:11:27+00:00"
   }
  ],
  "categories": {
@@ -10724,8 +10789,8 @@
   "chi": "Chicago",
   "nyc": "New York"
  },
- "last_run": "2026-12-29T02:56:35+00:00",
- "next_run": "2026-12-29T03:23:33+00:00",
+ "last_run": "2026-12-29T10:46:56+00:00",
+ "next_run": "2026-12-29T11:14:25+00:00",
  "status": "live",
  "error": null,
  "poll_minutes": 30
