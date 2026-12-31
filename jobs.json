@@ -1,6 +1,32 @@
 {
  "jobs": [
   {
+   "id": "4506557633",
+   "title": "Strategic Finance Manager",
+   "company": "William Vaughn",
+   "location": "Chicago, IL",
+   "posted": "2026-12-30",
+   "posted_label": "7 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/strategic-finance-manager-at-william-vaughn-4506557633",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQHaRcKo1i4rAw/company-logo_100_100/B4EaK3vIktIsAI-/0/1798378916399?e=2147483647&v=beta&t=iKJD_6m9LDQPYn9NZb8XXxg51ZZuJ7y7Jrf1J5pesmU",
+   "category": "stratfin",
+   "metro": "chi",
+   "first_seen": "2026-12-31T02:35:14+00:00"
+  },
+  {
+   "id": "4505377822",
+   "title": "VP, Corporate Development & Commercial Strategy",
+   "company": "Verano",
+   "location": "Chicago, IL",
+   "posted": "2026-12-30",
+   "posted_label": "10 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/vp-corporate-development-commercial-strategy-at-verano-4505377822",
+   "logo": "https://media.licdn.com/dms/image/v2/C4E0BAQFA3gm6zrX6CQ/company-logo_100_100/company-logo_100_100/0/1640657424884/verano_holdings_logo?e=2147483647&v=beta&t=obR9Eb6P0Wvi5n5dzN9qmCf7Oq2oDClEN_9rgO0JW64",
+   "category": "corpdev",
+   "metro": "chi",
+   "first_seen": "2026-12-31T02:29:06+00:00"
+  },
+  {
    "id": "4483277428",
    "title": "Sr. Data Scientist, Outcomes Research",
    "company": "Tempus AI",
@@ -10958,9 +10984,9 @@
   "chi": "Chicago",
   "nyc": "New York"
  },
- "last_run": "2026-12-30T15:42:28+00:00",
- "next_run": "2026-12-30T16:00:08+00:00",
+ "last_run": "2026-12-31T02:46:58+00:00",
+ "next_run": "2026-12-31T02:57:32+00:00",
  "status": "live",
- "error": "Corporate Development / Chicago: HTTP Error 429: Too Many Requests; Corporate Development / New York: HTTP Error 429: Too Many Requests; Strategic Finance / San Francisco: HTTP Error 429: Too Many Requests",
+ "error": "Corporate Development / San Francisco: HTTP Error 429: Too Many Requests; Corporate Development / Chicago: HTTP Error 429: Too Many Requests; Corporate Development / New York: HTTP Error 429: Too Many Requests",
  "poll_minutes": 30
 }
