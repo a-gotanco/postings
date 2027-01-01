@@ -1,6 +1,19 @@
 {
  "jobs": [
   {
+   "id": "4490829095",
+   "title": "Senior Director, Corporate Development",
+   "company": "Oscar Health",
+   "location": "New York, NY",
+   "posted": "2026-12-31",
+   "posted_label": "14 hours ago",
+   "url": "https://www.linkedin.com/jobs/view/senior-director-corporate-development-at-oscar-health-4490829095",
+   "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEme_7Xrp9Wyw/company-logo_100_100/B4DaCqDs2MIcAQ-/0/1789559492196/oscar_health_logo?e=2147483647&v=beta&t=FpgI0XL5LWuTYrv_1CMHxhhmrJCsJtKPrqh6fJWfsUA",
+   "category": "corpdev",
+   "metro": "nyc",
+   "first_seen": "2027-01-01T04:01:24+00:00"
+  },
+  {
    "id": "4494119894",
    "title": "Data Scientist, Global Data & Analytics (GDA) Team",
    "company": "Amazon",
@@ -10633,9 +10646,9 @@
   "chi": "Chicago",
   "nyc": "New York"
  },
- "last_run": "2026-12-31T23:41:38+00:00",
- "next_run": "2026-12-31T23:55:37+00:00",
+ "last_run": "2027-01-01T04:16:25+00:00",
+ "next_run": "2027-01-01T04:28:16+00:00",
  "status": "live",
- "error": "Corporate Development / San Francisco: HTTP Error 429: Too Many Requests; Corporate Development / Chicago: HTTP Error 429: Too Many Requests; Corporate Development / New York: HTTP Error 429: Too Many Requests",
+ "error": "Corporate Development / San Francisco: HTTP Error 429: Too Many Requests; Strategic Finance / Chicago: HTTP Error 429: Too Many Requests; Strategic Finance / New York: HTTP Error 429: Too Many Requests",
  "poll_minutes": 30
 }
